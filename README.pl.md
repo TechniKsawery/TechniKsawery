@@ -53,6 +53,7 @@ Uczeń technikum, profil Technik Programista, **TechniSchools Lublin**. Języki:
 - **[Deep Space Social App](https://github.com/TechniKsawery/deep-space-social-app)** — aplikacja społecznościowa we Flutterze + Supabase (auth, feed realtime, storage, i18n) w stylu glassmorphism.
 - **[Android Book Manager](https://github.com/TechniKsawery/android-book-manager)** — aplikacja na Androida w Kotlinie z warstwami data / viewmodel / UI.
 - **[Projekt konsolowy C++](https://github.com/TechniKsawery/cpp-console-project-2025)** — modularna aplikacja C/C++ budowana CMake i Make.
+- **[Useme Plugin](https://github.com/TechniKsawery/useme-plugin)** — wtyczka do Claude Code (wczesna wersja): wyszukiwanie zleceń wg kryteriów, wycena za całość, szkice ofert i wypełnianie formularza, zawsze z moim zatwierdzeniem przed wysłaniem. Prompt engineering, katalog projektów z CV/GitHuba, zabezpieczenia przed zgadywaniem danych.
 
 ## Technologie
 

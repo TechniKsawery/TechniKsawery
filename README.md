@@ -53,6 +53,7 @@ Programming Technician student at **TechniSchools Lublin**. Languages: Polish (n
 - **[Deep Space Social App](https://github.com/TechniKsawery/deep-space-social-app)** — Flutter + Supabase social app (auth, realtime feed, storage, i18n) with a glassmorphism UI.
 - **[Android Book Manager](https://github.com/TechniKsawery/android-book-manager)** — Kotlin Android app with a data / viewmodel / UI layering.
 - **[C++ Console Project](https://github.com/TechniKsawery/cpp-console-project-2025)** — modular C/C++ console app built with CMake and Make.
+- **[Useme Plugin](https://github.com/TechniKsawery/useme-plugin)** — Claude Code plugin (early version) for finding freelance gigs, pricing them and drafting offers, always with my approval before sending. Prompt engineering, a CV/GitHub-backed project catalog, and guardrails against guessed data.
 
 ## Tech stack
 
