@@ -8,9 +8,10 @@ Full-stack, mobile and backend systems designed end to end — architecture, dat
 
 [![CV English](https://img.shields.io/badge/CV-English-1f6feb?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](cv/Ksawery_Bloch_CV_EN.pdf)
 [![CV Polski](https://img.shields.io/badge/CV-Polski-d93f0b?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](cv/Ksawery_Bloch_CV_PL.pdf)
+[![CV Deutsch](https://img.shields.io/badge/CV-Deutsch-2ea44f?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](cv/Ksawery_Bloch_CV_DE.pdf)
 [![Email](https://img.shields.io/badge/Email-blochksawery%40gmail.com-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:blochksawery@gmail.com)
 
-🇬🇧 English · 🇵🇱 [Wersja polska](README.pl.md)
+🇬🇧 English · 🇵🇱 [Polski](README.pl.md) · 🇩🇪 [Deutsch](README.de.md)
 
 </div>
 
@@ -24,7 +25,7 @@ Programming Technician student at **TechniSchools Lublin**. Languages: Polish (n
 
 **Work model:** 100% remote, asynchronous, independent. I do my best work on well-scoped, self-contained systems with written communication (specs, issues, pull requests) instead of constant meetings, and I let the delivered work speak for itself. Based in Lublin, Poland; open to employers and clients worldwide.
 
-> 📄 **Looking for a CV?** [English (PDF)](cv/Ksawery_Bloch_CV_EN.pdf) · [Polski (PDF)](cv/Ksawery_Bloch_CV_PL.pdf)
+> 📄 **Looking for a CV?** [English (PDF)](cv/Ksawery_Bloch_CV_EN.pdf) · [Polski (PDF)](cv/Ksawery_Bloch_CV_PL.pdf) · [Deutsch (PDF)](cv/Ksawery_Bloch_CV_DE.pdf)
 
 ## Featured projects
 
@@ -34,7 +35,7 @@ Programming Technician student at **TechniSchools Lublin**. Languages: Polish (n
 | 📱 **[GradePredictor](https://github.com/TechniKsawery/grade-predictor)** · [**live demo**](https://techniksawery.github.io/grade-predictor/) | Cross-platform student app that imports grades and exams from the Librus school system, uses Gemini AI to interpret non-standard grade entries, calculates weighted averages and what is needed to reach a target grade, and adds exams to Google Calendar. PL/EN/DE. | Flutter · Dart · Riverpod · Supabase · Gemini API |
 | 🗂️ **[Mini Jira SaaS](https://github.com/TechniKsawery/mini-jira-team-management)** · [**live demo**](https://techniksawery.github.io/mini-jira-team-management/) | Kanban team-management platform: real-time chat and presence (Socket.IO), teams and roles, analytics, attachments, audit trail. Strict layered backend (routes → controllers → services → repositories), JWT + RBAC, Zod validation, PostgreSQL Row Level Security, Docker Compose and CI. | TypeScript · React · Node.js · Supabase · Docker · GitHub Actions |
 | ✍️ **[Editorial Workflow Automation](https://github.com/TechniKsawery/editorial-workflow-automation)** · [**live demo**](https://techniksawery.github.io/editorial-workflow-automation/) | CMS for editorial teams covering the whole article lifecycle (Idea → Draft → Review → Scheduled → Published) with a state machine, role system, calendar, scheduled-publishing worker and real-time WebSocket notifications. Monorepo with npm workspaces. | TypeScript · React · Vite · Prisma · Socket.IO |
-| ⚽ **[Scout Pro](https://github.com/TechniKsawery/scout-pro-football-platform)** · [**live demo**](https://techniksawery.github.io/scout-pro-football-platform/) | Football scouting platform: player CRUD, custom SVG radar charts, reports with transfer recommendation, Gemini-powered analysis with a local fallback generator, watchlist, notifications, video, PDF export, RBAC (Admin / Head Scout / Scout). | TypeScript · React · Node.js · Prisma · Gemini AI |
+| ⚽ **[Scout Pro](https://github.com/TechniKsawery/scout-pro-football-platform)** · [**live demo**](https://techniksawery.github.io/scout-pro-football-platform/) | Football scouting platform: player CRUD, 1–20 player ratings, reports with transfer recommendation, Gemini-powered analysis with a local fallback generator, watchlist, notifications, video, PDF export, RBAC (Admin / Head Scout / Scout). | TypeScript · React · Node.js · Prisma · Gemini AI |
 | 🧪 **[E-Commerce QA Suite](https://github.com/TechniKsawery/sklepczekolada-test-automation)** | End-to-end test automation for a live online shop: 12 documented scenarios — search, filtering, cart, free-shipping threshold, login, registration, parcel-locker delivery, guest and B2B checkout, payment redirect. | Python · pytest · Playwright |
 
 ### Cybersecurity (authorized lab work only)
@@ -76,7 +77,6 @@ Programming Technician student at **TechniSchools Lublin**. Languages: Polish (n
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
 ![MS SQL](https://img.shields.io/badge/MS_SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)

@@ -8,9 +8,10 @@ Systemy full-stack, mobilne i backendowe projektowane od A do Z — architektura
 
 [![CV English](https://img.shields.io/badge/CV-English-1f6feb?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](cv/Ksawery_Bloch_CV_EN.pdf)
 [![CV Polski](https://img.shields.io/badge/CV-Polski-d93f0b?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](cv/Ksawery_Bloch_CV_PL.pdf)
+[![CV Deutsch](https://img.shields.io/badge/CV-Deutsch-2ea44f?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](cv/Ksawery_Bloch_CV_DE.pdf)
 [![Email](https://img.shields.io/badge/Email-blochksawery%40gmail.com-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:blochksawery@gmail.com)
 
-🇵🇱 Polski · 🇬🇧 [English version](README.md)
+🇵🇱 Polski · 🇬🇧 [English](README.md) · 🇩🇪 [Deutsch](README.de.md)
 
 </div>
 
@@ -24,7 +25,7 @@ Uczeń technikum, profil Technik Programista, **TechniSchools Lublin**. Języki:
 
 **Model pracy:** 100% zdalnie, asynchronicznie, samodzielnie. Najlepiej pracuje mi się nad dobrze określonymi, zamkniętymi systemami, przy komunikacji pisemnej (specyfikacje, issues, pull requesty) zamiast ciągłych spotkań — niech mówi za mnie dostarczona robota. Lublin; otwarty na współpracę z firmami i klientami z całego świata.
 
-> 📄 **Szukasz CV?** [Polski (PDF)](cv/Ksawery_Bloch_CV_PL.pdf) · [English (PDF)](cv/Ksawery_Bloch_CV_EN.pdf)
+> 📄 **Szukasz CV?** [Polski (PDF)](cv/Ksawery_Bloch_CV_PL.pdf) · [English (PDF)](cv/Ksawery_Bloch_CV_EN.pdf) · [Deutsch (PDF)](cv/Ksawery_Bloch_CV_DE.pdf)
 
 ## Wybrane projekty
 
@@ -34,7 +35,7 @@ Uczeń technikum, profil Technik Programista, **TechniSchools Lublin**. Języki:
 | 📱 **[GradePredictor](https://github.com/TechniKsawery/grade-predictor)** · [**demo na żywo**](https://techniksawery.github.io/grade-predictor/) | Wieloplatformowa aplikacja dla uczniów: pobiera oceny i sprawdziany z Librusa, interpretuje nietypowe wpisy ocen z pomocą Gemini AI, liczy średnie ważone i to, czego brakuje do oceny docelowej, oraz dodaje sprawdziany do Kalendarza Google. PL/EN/DE. | Flutter · Dart · Riverpod · Supabase · Gemini API |
 | 🗂️ **[Mini Jira SaaS](https://github.com/TechniKsawery/mini-jira-team-management)** · [**demo na żywo**](https://techniksawery.github.io/mini-jira-team-management/) | Platforma Kanban do zarządzania zespołem: czat i status online w czasie rzeczywistym (Socket.IO), zespoły i role, analityka, załączniki, historia aktywności. Rygorystyczny backend warstwowy (routes → controllers → services → repositories), JWT + RBAC, walidacja Zod, PostgreSQL Row Level Security, Docker Compose i CI. | TypeScript · React · Node.js · Supabase · Docker · GitHub Actions |
 | ✍️ **[Editorial Workflow Automation](https://github.com/TechniKsawery/editorial-workflow-automation)** · [**demo na żywo**](https://techniksawery.github.io/editorial-workflow-automation/) | CMS dla redakcji obejmujący cały cykl życia artykułu (Idea → Draft → Review → Scheduled → Published): maszyna stanów, role, kalendarz, worker zaplanowanych publikacji i powiadomienia WebSocket. Monorepo z npm workspaces. | TypeScript · React · Vite · Prisma · Socket.IO |
-| ⚽ **[Scout Pro](https://github.com/TechniKsawery/scout-pro-football-platform)** · [**demo na żywo**](https://techniksawery.github.io/scout-pro-football-platform/) | Platforma scoutingowa dla klubów piłkarskich: CRUD zawodników, autorskie wykresy radarowe SVG, raporty z rekomendacją transferową, analiza Gemini z lokalnym generatorem awaryjnym, watchlista, powiadomienia, wideo, eksport PDF, RBAC (Admin / Head Scout / Scout). | TypeScript · React · Node.js · Prisma · Gemini AI |
+| ⚽ **[Scout Pro](https://github.com/TechniKsawery/scout-pro-football-platform)** · [**demo na żywo**](https://techniksawery.github.io/scout-pro-football-platform/) | Platforma scoutingowa dla klubów piłkarskich: CRUD zawodników, oceny zawodników w skali 1–20, raporty z rekomendacją transferową, analiza Gemini z lokalnym generatorem awaryjnym, watchlista, powiadomienia, wideo, eksport PDF, RBAC (Admin / Head Scout / Scout). | TypeScript · React · Node.js · Prisma · Gemini AI |
 | 🧪 **[E-Commerce QA Suite](https://github.com/TechniKsawery/sklepczekolada-test-automation)** | Automatyzacja testów E2E działającego sklepu internetowego: 12 udokumentowanych scenariuszy — wyszukiwanie, filtrowanie, koszyk, próg darmowej dostawy, logowanie, rejestracja, paczkomat, zamówienia gościa i B2B, przekierowanie do płatności. | Python · pytest · Playwright |
 
 ### Cyberbezpieczeństwo (wyłącznie autoryzowane laboratoria)
@@ -76,7 +77,6 @@ Uczeń technikum, profil Technik Programista, **TechniSchools Lublin**. Języki:
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
 ![MS SQL](https://img.shields.io/badge/MS_SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
